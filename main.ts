@@ -9,7 +9,7 @@ Serves 4: 500 g beef brisket, 3 cm cubes; 1.5 L water; 5 kluwek; 6 shallots; 4 g
 1. Crack kluwek, scoop out the black flesh; soak in 100 ml hot water 15 min until soft.
 2. Blend shallots, garlic, candlenuts, turmeric, coriander, cumin, kluwek and its soaking water to a smooth paste.
 3. Boil beef in the water; skim foam, simmer on low 45 min.
-4. Fry paste in oil over medium heat with galangal, lemongrass and leaves 5 min, until fragrant and dark.
+4. Fry paste in oil over medium heat with galangal, lemongrass and leaves 5 min, until fragrant, dark, and oil glistens at the edges.
 5. Stir paste, salt and sugar into the beef; simmer 45-60 min more until fork-tender and inky black.
 6. Serve over rice topped with short bean sprouts, halved salted egg, sambal, lime, fried shallots, spring onions.`;
 
